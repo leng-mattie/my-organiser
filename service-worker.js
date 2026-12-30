@@ -2,7 +2,7 @@
    Caches every file the app needs so it opens with no internet.
    All paths are relative to this file, so it works in a sub-folder (e.g. GitHub Pages).
    When you change any app file, bump VERSION so phones pick up the new copy. */
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.1.0';
 const CACHE = 'my-organiser-' + VERSION;
 const FILES = [
   './',
